@@ -1,0 +1,16 @@
+# Build directories
+cmake-build-*/
+build/
+
+# IDE
+.idea/
+
+# Qt generated
+*_autogen/
+
+# Compiled output
+*.exe
+*.dll
+*.obj
+*.o
+*.bin
